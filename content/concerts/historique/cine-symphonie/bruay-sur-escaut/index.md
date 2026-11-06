@@ -8,8 +8,6 @@ tags: ["cinéma"]
 
 > {{< icon "location-dot" >}} Salle Polyvalente, Bruay sur l'Escaut
 
-*Entrée libre, sur inscription*
-
 {{< figure
     src="feature.jpg"
     alt="Affiche"

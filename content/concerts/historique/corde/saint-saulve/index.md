@@ -8,10 +8,6 @@ tags: ["Pachelbel","Pergolèse","Jenkins"]
 
 > {{< icon "location-dot" >}} Église Saint-Martin, Saint-Saulve
 
-Concert organisé dans le cadre des Journées du patrimoine.
-
-*Entrée libre*
-
 {{< figure
     src="feature.jpg"
     dir="corde"

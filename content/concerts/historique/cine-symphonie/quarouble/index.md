@@ -8,8 +8,6 @@ tags: ["cinéma"]
 
 > {{< icon "location-dot" >}} Salle des Fêtes, Quarouble
 
-Concert gratuit **sur invitation**, (à retirer en mairie à partir du 1er octobre).
-
 {{< figure
     src="feature.jpg"
     dir=""

@@ -9,7 +9,7 @@ defaultContentLanguage = "fr"
 # pluralizeListTitles = "true" # hugo function useful for non-english languages, find out more in  https://gohugo.io/getting-started/configuration/#pluralizelisttitles
 contentDir = 'content/'
 enableRobotsTXT = true
-paginate = 10
+paginate = 12
 summaryLength = 0
 
 buildDrafts = false
