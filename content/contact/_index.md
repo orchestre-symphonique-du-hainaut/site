@@ -14,14 +14,14 @@ __*Orchestre Symphonique du Hainaut*__
 59880 Saint-Saulve
 {{</ lead >}}
 
-<!-- {{< alert icon="phone" >}}**06 72 71 92 70**{{< /alert >}} -->  
-{{< button href="mailto://orchestre-symphonique-du-hainaut@outlook.com">}}
-{{< icon "email" >}} orchestre-symphonique-du-hainaut@outlook.com
+<!-- {{< alert icon="phone" >}}**06 72 71 92 70**{{< /alert >}} -->
+{{< button href="mailto:contact@osdh.fr">}}
+{{< icon "email" >}} contact@osdh.fr
 {{< /button >}}
 
-## Pour nous rejoindre :
+<!-- ## Pour nous rejoindre : -->
 
-<div class="wrapper full-width">
-  <div class="hidelogo"></div>
-  <iframe id="hcontact" scrolling="no" src="https://oshaccordparfait.opentalent.fr/formulaire-de-contact#c161538"></iframe>
-</div>
+<!-- <div class="wrapper full-width"> -->
+<!--   <div class="hidelogo"></div> -->
+<!--   <iframe id="hcontact" scrolling="no" src="https://oshaccordparfait.opentalent.fr/formulaire-de-contact#c161538"></iframe> -->
+<!-- </div> -->
